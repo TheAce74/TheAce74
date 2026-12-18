@@ -8,7 +8,8 @@
 // import lwb from "@/assets/lwb.webp";
 import ypmc from "@/assets/ypmc.webp";
 import alajo from "@/assets/alajo.webp";
-// import bcl from "@/assets/bcl.webp";
+import bcl from "@/assets/bcl.webp";
+import kingsroute from "@/assets/kingsroute.webp";
 import umuigboDiaspora from "@/assets/umuigbodiaspora.webp";
 // import ratemate from "@/assets/ratemate.webp";
 // import novanote from "@/assets/novanote.webp";
@@ -101,6 +102,13 @@ export const PROJECTS = [
     github: "https://github.com/TheAce74",
   },
   {
+    title: "Bridge Credit Limited",
+    tools: ["Vue", "NestJS", "PostgreSQL", "Flutter"],
+    pic: bcl,
+    link: "https://app.bridgecredit.ng",
+    github: "https://github.com/TheAce74",
+  },
+  {
     title: "YPMC",
     tools: ["Next", "Tailwind CSS", "Shadcn UI", "Web Sockets"],
     pic: ypmc,
@@ -108,24 +116,24 @@ export const PROJECTS = [
     github: "https://github.com/TheAce74",
   },
   {
-    title: "Alajo",
-    tools: ["Nuxt", "Vue", "Typescript", "Zod"],
-    pic: alajo,
-    link: "https://alajo.app",
+    title: "KingsRoute",
+    tools: ["React Native", "Expo", "Mapbox", "Tanstack Start"],
+    pic: kingsroute,
+    link: "https://kingsroute.org",
     github: "https://github.com/TheAce74",
   },
-  // {
-  //   title: "Bridge Credit Limited",
-  //   tools: ["Vue", "NestJS", "PostgreSQL", "Flutter"],
-  //   pic: bcl,
-  //   link: "https://app.bridgecredit.ng",
-  //   github: "https://github.com/TheAce74",
-  // },
   {
     title: "Umuigbo Diaspora",
     tools: ["Tanstack Start", "NestJS", "Prisma", "Stripe", "Brevo"],
     pic: umuigboDiaspora,
     link: "https://umuigbodiaspora.com",
+    github: "https://github.com/TheAce74",
+  },
+  {
+    title: "Alajo",
+    tools: ["Nuxt", "Vue", "Typescript", "Zod"],
+    pic: alajo,
+    link: "https://alajo.app",
     github: "https://github.com/TheAce74",
   },
   // {
