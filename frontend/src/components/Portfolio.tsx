@@ -1,4 +1,3 @@
-import { v4 as uuidv4 } from "uuid";
 import { BsGithub } from "react-icons/bs";
 import { BiLinkExternal } from "react-icons/bi";
 import { ReactNode, memo, useMemo } from "react";
@@ -38,7 +37,7 @@ function Portfolio({ title, icon }: PortfolioProps) {
       </h2>
       <div className="portfolio__projects">
         {projects.map((project) => (
-          <div key={uuidv4()}>
+          <div key={project.title}>
             <div className="portfolio__project">
               {spinner()}
               <img
@@ -53,7 +52,7 @@ function Portfolio({ title, icon }: PortfolioProps) {
               <div className="portfolio__container">
                 <div className="portfolio__tags" aria-label="tools used">
                   {project.tools.map((tool) => (
-                    <span key={uuidv4()}>{tool}</span>
+                    <span key={tool}>{tool}</span>
                   ))}
                 </div>
                 <div className="portfolio__links">

@@ -1,4 +1,3 @@
-import { v4 as uuidv4 } from "uuid";
 import { ReactNode, memo, useMemo } from "react";
 import { InView } from "react-intersection-observer";
 import { SKILLS } from "@/utils/constants";
@@ -34,7 +33,7 @@ function Skills({ title, icon }: SkillsProps) {
       </h2>
       <div className="skills__grid">
         {skills.map((skill) => (
-          <div className="skills__card" key={uuidv4()}>
+          <div className="skills__card" key={skill.title}>
             <div
               className={`skills__icon ${skill.title
                 .split(/\s+|\./)

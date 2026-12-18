@@ -1,5 +1,4 @@
 import { ReactNode, memo, useMemo, useRef, useState } from "react";
-import { v4 as uuidv4 } from "uuid";
 import { FaAngleLeft, FaAngleRight } from "react-icons/fa";
 import { InView } from "react-intersection-observer";
 import { TESTIMONIALS } from "@/utils/constants";
@@ -72,7 +71,7 @@ function Testimonials({ title, icon }: TestimonialsProps) {
       <div className="slideshow-container" {...handlers}>
         <div className="wrapper" ref={sliderRef}>
           {testimonials.map((testimonial) => (
-            <Testimonial key={uuidv4()} testimonial={testimonial} />
+            <Testimonial key={testimonial.name} testimonial={testimonial} />
           ))}
         </div>
         <button
@@ -93,7 +92,7 @@ function Testimonials({ title, icon }: TestimonialsProps) {
       <div className="dot-container">
         {testimonials.map((_, index) => (
           <button
-            key={uuidv4()}
+            key={index}
             className={index === slides ? "dot dot--active" : "dot"}
             aria-label={`Go to testimonial ${index + 1}`}
             onClick={() => showSlides(index)}
