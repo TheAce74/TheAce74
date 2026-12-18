@@ -1042,11 +1042,11 @@ header {
   }
 
   .works {
-    height: 1100px;
+    height: 1360px;
     padding: 50px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
     grid-gap: 50px;
 
     .intro {
@@ -1069,8 +1069,8 @@ header {
     }
 
     .outro {
-      grid-column: 1;
-      grid-row: 4;
+      grid-column: 2;
+      grid-row: 5;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -1138,7 +1138,11 @@ header {
     }
     .card3 {
       grid-column: 2;
-      grid-row: 3 / span2;
+      grid-row: 3 / span 2;
+    }
+    .card4 {
+      grid-column: 1;
+      grid-row: 4 / span 2;
     }
 
     .card-head {
@@ -1203,6 +1207,9 @@ header {
       background-image: url("./assets/bcl.webp") !important;
     }
     div[title="third"] {
+      background-image: url("./assets/kingsroute.webp") !important;
+    }
+    div[title="fourth"] {
       background-image: url("./assets/umuigbodiaspora.webp") !important;
     }
   }
@@ -1306,7 +1313,7 @@ header {
   }
 
   .work-adjust {
-    height: 2000px;
+    height: 2500px;
     padding: 20px;
     display: flex;
     flex-direction: column;
@@ -1448,6 +1455,9 @@ header {
       background-image: url("./assets/bcl.webp") !important;
     }
     div[title="third"] {
+      background-image: url("./assets/kingsroute.webp") !important;
+    }
+    div[title="fourth"] {
       background-image: url("./assets/umuigbodiaspora.webp") !important;
     }
   }

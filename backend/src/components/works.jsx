@@ -4,7 +4,8 @@ import {
   SiRedis,
   SiNestjs,
   SiPostgresql,
-  // SiTypeorm,
+  SiTypeorm,
+  SiDrizzle,
   SiPrisma,
 } from "react-icons/si";
 
@@ -40,7 +41,7 @@ export default function Works() {
           <div className="card-img" title="first">
           </div>
         </div>
-        {/* <div className="card card2">
+        <div className="card card2">
           <div className="card-head">
             <h2>
               <a href="https://app.bridgecredit.ng" target="_blank">
@@ -61,8 +62,30 @@ export default function Works() {
           </div>
           <div className="card-img" title="second">
           </div>
-        </div> */}
+        </div>
         <div className="card card3">
+          <div className="card-head">
+            <h2>
+              <a href="https://kingsroute.org" target="_blank">
+                KingsRoute
+              </a>
+            </h2>
+            <span>
+              <h3>
+                <SiNestjs aria-hidden="true" /> NestJS
+              </h3>
+              <h3>
+                <SiPostgresql aria-hidden="true" /> PostGIS
+              </h3>
+              <h3>
+                <SiDrizzle aria-hidden="true" /> Drizzle
+              </h3>
+            </span>
+          </div>
+          <div className="card-img" title="third">
+          </div>
+        </div>
+        <div className="card card4">
           <div className="card-head">
             <h2>
               <a href="https://umuigbodiaspora.com" target="_blank">
@@ -81,7 +104,7 @@ export default function Works() {
               </h3>
             </span>
           </div>
-          <div className="card-img" title="third">
+          <div className="card-img" title="fourth">
           </div>
         </div>
         <div className="outro">

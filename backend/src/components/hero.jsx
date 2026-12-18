@@ -21,8 +21,8 @@ export default function Hero() {
             <h2>Show me the code.</h2>
             <p>
               I architect and develop robust, scalable backend systems, REST
-              APIs, databases, and cloud infrastructure, with Node.js and
-              Express.
+              APIs, databases, and cloud infrastructure, with Node.js, Express,
+              and NestJS.
             </p>
             <a
               href="https://api.whatsapp.com/send?phone=2347063265056"
