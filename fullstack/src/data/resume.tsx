@@ -26,7 +26,7 @@ export const DATA = {
     message: "Open to work",
   },
   summary:
-    "I'm a fullstack engineer who thrives whether I'm building a product from scratch or joining one mid-flight to make it better, like getting promoted to core engineer at Seamailer, or driving measurable performance and UX wins on contract work like YPMC. I build across web and mobile, with a strong foundation in TypeScript, Vue, React, and Node.js. Since 2021, I've gone from teaching to full-time engineering, and I'm currently expanding my frontiers in software engineering.",
+    "I'm a fullstack engineer who thrives whether I'm building a product from scratch or joining one mid-flight to make it better, like getting promoted to core engineer at Seamailer, or driving measurable performance and UX wins on contract work like YPMC. I build across web and mobile, with a strong foundation in TypeScript, Vue, React, and Node.js. I've been building since 2021 and working professionally since 2024, going from teaching to shipping production software, and I'm currently expanding my frontiers in software engineering.",
   avatarUrl: "/me.webp",
   techStack: [
     "HTML",
@@ -182,26 +182,14 @@ export const DATA = {
     {
       company: "Seamailer",
       href: "https://seamailer.app",
-      badges: ["Full-time"],
+      badges: ["Part-time"],
       location: "Remote, Lagos",
       title: "Fullstack Engineer",
       logoUrl: "/seamailer.png",
       start: "September 2024",
       end: "Present",
       description:
-        "Started as a frontend engineer and was promoted to fullstack for the impact of my work, now a core engineer on the product. Build and maintain high-performance UIs with Vue.js, implement backend API logic for complex business requirements, and take part in code reviews across features, enhancements, and fixes. Currently helping ship and support the platform for 1,000+ active users.",
-    },
-    {
-      company: "Assist Factory",
-      href: "https://assistfactory.com",
-      badges: ["Part-time"],
-      location: "Remote, United States",
-      title: "Frontend Engineer",
-      logoUrl: "/assistfactory.jpg",
-      start: "November 2024",
-      end: "Present",
-      description:
-        "Brought on as the core frontend engineer to help build this platform connecting businesses with skilled virtual assistants from the ground up. Designed and shipped the request system powering task management, built real-time messaging for seamless client-assistant communication, and owned the UI end-to-end for a polished, professional experience.",
+        "Started as a frontend engineer and was promoted to fullstack for the impact of my work, now a core engineer on the product. Build and maintain high-performance UIs with Vue.js, implement backend API logic for complex business requirements, and take part in code reviews across features, enhancements, and fixes. Currently helping ship and support the platform for 1k+ active users.",
     },
     {
       company: "SBSC",
@@ -216,6 +204,30 @@ export const DATA = {
         "Senior frontend engineer delivering software solutions across SBSC's client portfolio on a contract basis, specific projects and clients are confidential under NDA.",
     },
     {
+      company: "Assist Factory",
+      href: "https://assistfactory.com",
+      badges: ["Part-time"],
+      location: "Remote, United States",
+      title: "Frontend Engineer",
+      logoUrl: "/assistfactory.jpg",
+      start: "November 2024",
+      end: "October 2026",
+      description:
+        "Brought on as the core frontend engineer to help build this platform connecting businesses with skilled virtual assistants from the ground up. Designed and shipped the request system powering task management, built real-time messaging for seamless client-assistant communication, and owned the UI end-to-end for a polished, professional experience.",
+    },
+    {
+      company: "Bridge Credit Limited",
+      href: "https://app.bridgecredit.ng",
+      badges: ["Contract"],
+      location: "Remote, Lagos",
+      title: "Fullstack Engineer",
+      logoUrl: "/bcl.png",
+      start: "March 2026",
+      end: "July 2026",
+      description:
+        "Joined as a fullstack engineer on a contract to help build Bridge Credit's loan platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
+    },
+    {
       company: "Umuigbo Diaspora",
       href: "https://umuigbodiaspora.com",
       badges: ["Contract"],
@@ -227,18 +239,6 @@ export const DATA = {
       description:
         "Brought on as the sole engineer to architect and build Umuigbo Diaspora from scratch on a contract engagement, a platform connecting the Igbo diaspora with home through a suite of tools and services for Igbos living abroad. Owned everything end-to-end: architecture, frontend, backend, and deployment.",
     },
-    // {
-    //   company: "Bridge Credit Limited",
-    //   href: "https://app.bridgecredit.ng",
-    //   badges: ["Contract"],
-    //   location: "Remote, Lagos",
-    //   title: "Fullstack Engineer",
-    //   logoUrl: "/bcl.png",
-    //   start: "March 2026",
-    //   end: "July 2026",
-    //   description:
-    //     "Joined as a fullstack engineer on a contract to help build Bridge Credit's loan platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
-    // },
     {
       company: "YPMC",
       badges: ["Contract"],
@@ -280,6 +280,7 @@ export const DATA = {
     "assist-factory",
     "bcl",
     "ypmc",
+    "kingsroute",
     "umuigbo-diaspora",
     "alajo",
   ],
@@ -296,11 +297,11 @@ export const DATA = {
       solution:
         "Seamailer is an email marketing platform that helps businesses send personalized campaigns, automate customer journeys, and track performance, built for startups that need conversion-focused email marketing without the complexity.",
       myRole:
-        "Started as a frontend engineer and was promoted to fullstack for the impact of my work, now a core engineer on the product, serving 1,000+ active users. Ship features across the stack, from campaign scheduling and automation to a drag-and-drop template editor, and take part in code reviews for every feature, enhancement, and fix that ships.",
+        "Started as a frontend engineer and was promoted to fullstack for the impact of my work, now a core engineer on the product, serving 1k+ active users. Ship features across the stack, from campaign scheduling and automation to a drag-and-drop template editor, and take part in code reviews for every feature, enhancement, and fix that ships.",
       description:
-        "Promoted from frontend to fullstack engineer for my impact, now a core engineer on this email marketing platform, serving 1,000+ active users. Ship features across the stack, from campaign scheduling and automation to a drag-and-drop template editor, and take part in code reviews for every feature, enhancement, and fix that ships.",
+        "Promoted from frontend to fullstack engineer for my impact, now a core engineer on this email marketing platform, serving 1k+ active users. Ship features across the stack, from campaign scheduling and automation to a drag-and-drop template editor, and take part in code reviews for every feature, enhancement, and fix that ships.",
       impact: [
-        { label: "Active users served", value: "1,000+" },
+        { label: "Active users served", value: "1k+" },
         { label: "Role growth", value: "Promoted frontend → fullstack" },
         {
           label: "Ownership",
@@ -345,10 +346,59 @@ export const DATA = {
       video: "",
     },
     {
+      slug: "bcl",
+      title: "Bridge Credit Limited",
+      href: "https://app.bridgecredit.ng",
+      dates: "Mar 2026 - Jul 2026",
+      role: "Fullstack Engineer",
+      active: true,
+      problem:
+        "Bridge Credit needed a customer-facing loan platform, web and native mobile, built from the ground up to take their lending product to real customers.",
+      solution:
+        "Bridge Credit is a lending platform that gives everyday Nigerians fast access to credit, from application to disbursement, across web and native mobile.",
+      myRole:
+        "Joined as a fullstack engineer on a contract to help build the platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
+      description:
+        "Joined as a fullstack engineer on a contract to help build Bridge Credit's loan platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
+      impact: [
+        { label: "Scope", value: "Web + native mobile (Flutter) shipped" },
+        { label: "Ownership", value: "Owned the web experience end-to-end" },
+      ],
+      features: [
+        "Customer onboarding flow",
+        "Loan application and management workflow",
+        "Bank account verification via Mono",
+        "Automated transactional emails via Seamailer",
+        "Native mobile app (Flutter) alongside the web platform",
+        "Monorepo architecture (PNPM Workspaces) powering both customer and admin web tools",
+      ],
+      technologies: [
+        "Vue",
+        "TailwindCSS",
+        "NestJS",
+        "PostgreSQL",
+        "TypeORM",
+        "PNPM Workspaces",
+        "Mono",
+        "Seamailer",
+        "Typescript",
+        "Flutter",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://app.bridgecredit.ng",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/bcl.webp",
+      video: "",
+    },
+    {
       slug: "assist-factory",
       title: "Assist Factory",
       href: "https://assistfactory.com",
-      dates: "Nov 2024 - Present",
+      dates: "Nov 2024 - Oct 2026",
       role: "Frontend Engineer (Core)",
       active: true,
       problem:
@@ -396,55 +446,6 @@ export const DATA = {
       image: "/assistfactory.webp",
       video: "",
     },
-    // {
-    //   slug: "bcl",
-    //   title: "Bridge Credit Limited",
-    //   href: "https://app.bridgecredit.ng",
-    //   dates: "Mar 2026 - Jul 2026",
-    //   role: "Fullstack Engineer",
-    //   active: true,
-    //   problem:
-    //     "Bridge Credit needed a customer-facing loan platform, web and native mobile, built from the ground up to take their lending product to real customers.",
-    //   solution:
-    //     "Bridge Credit is a lending platform that gives everyday Nigerians fast access to credit, from application to disbursement, across web and native mobile.",
-    //   myRole:
-    //     "Joined as a fullstack engineer on a contract to help build the platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
-    //   description:
-    //     "Joined as a fullstack engineer on a contract to help build Bridge Credit's loan platform from the ground up, owned the web experience end-to-end, from onboarding to loan applications, and picked up Flutter to contribute to the native mobile app alongside the team.",
-    //   impact: [
-    //     { label: "Scope", value: "Web + native mobile (Flutter) shipped" },
-    //     { label: "Ownership", value: "Owned the web experience end-to-end" },
-    //   ],
-    //   features: [
-    //     "Customer onboarding flow",
-    //     "Loan application and management workflow",
-    //     "Bank account verification via Mono",
-    //     "Automated transactional emails via Seamailer",
-    //     "Native mobile app (Flutter) alongside the web platform",
-    //     "Monorepo architecture (PNPM Workspaces) powering both customer and admin web tools",
-    //   ],
-    //   technologies: [
-    //     "Vue",
-    //     "TailwindCSS",
-    //     "NestJS",
-    //     "PostgreSQL",
-    //     "TypeORM",
-    //     "PNPM Workspaces",
-    //     "Mono",
-    //     "Seamailer",
-    //     "Typescript",
-    //     "Flutter",
-    //   ],
-    //   links: [
-    //     {
-    //       type: "Website",
-    //       href: "https://app.bridgecredit.ng",
-    //       icon: <Icons.globe className="size-3" />,
-    //     },
-    //   ],
-    //   image: "/bcl.webp",
-    //   video: "",
-    // },
     {
       slug: "ypmc",
       title: "YPMC",
@@ -494,6 +495,86 @@ export const DATA = {
         },
       ],
       image: "/ypmc.webp",
+      video: "",
+    },
+    {
+      slug: "kingsroute",
+      title: "KingsRoute",
+      href: "https://kingsroute.org",
+      dates: "Apr 2026 - Dec 2026",
+      role: "Fullstack & Mobile Engineer (Sole Engineer)",
+      active: true,
+      problem:
+        "Relocating to a new city or navigating unfamiliar streets often cuts people off from their local church simply because finding it is hard, and general-purpose maps know nothing about a ministry's structure of regional HQs, zones, groups, chapters, and cells.",
+      solution:
+        "KingsRoute is a geospatial platform that connects members of the Loveworld Nation to their nearest places of worship and fellowship, with a mobile app for navigation and carpooling, an admin portal for oversight, and a public landing site for shareable location links.",
+      myRole:
+        "Sole engineer on the whole platform, from architecture to store release. Built the NestJS and PostGIS backend, the Expo mobile app with Mapbox navigation, the super-admin portal, and the public landing site in a single pnpm monorepo, then shipped the app to Google Play and the Loveworld App Store.",
+      description:
+        "Architected and built KingsRoute solo, a geospatial platform that connects members of the Loveworld Nation to their nearest churches and cell meetings. Shipped a NestJS and PostGIS backend, an Expo mobile app with turn-by-turn and offline navigation, a super-admin portal, and a public landing site, and released the app on Google Play and the Loveworld App Store.",
+      impact: [
+        { label: "Role", value: "Sole engineer, architecture to store release" },
+        {
+          label: "Platform",
+          value: "4 apps (API, mobile, admin portal, landing) in one monorepo",
+        },
+        {
+          label: "Distribution",
+          value: "Live on Google Play & the Loveworld App Store",
+        },
+      ],
+      features: [
+        "Map of locations by ministry hierarchy, with verified and unverified pins",
+        "Turn-by-turn navigation with voice guidance, live notifications, and Android picture-in-picture",
+        "Offline map downloads for bounded areas",
+        "Radius search backed by PostGIS spatial queries",
+        "Brethren carpool: drivers broadcast routes, riders send pickup requests",
+        "Shareable location links with social previews for first-timers",
+        "Claim-a-branch flow so local admins can manage their own locations",
+        "Push notifications and home-church proximity alerts",
+        "KingsChat SSO, email login, and biometric unlock",
+        "Super-admin portal with claim review, bulk location upload, and a legal-policy CMS",
+      ],
+      technologies: [
+        "React Native",
+        "Expo",
+        "NativeWind",
+        "Mapbox",
+        "Tanstack Start",
+        "Tanstack Query",
+        "NestJS",
+        "PostgreSQL",
+        "PostGIS",
+        "Drizzle",
+        "Zustand",
+        "Zod",
+        "TailwindCSS",
+        "Typescript",
+        "Sentry",
+        "Maestro",
+        "Playwright",
+        "Jest",
+        "Resend",
+        "PNPM Workspaces",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://kingsroute.org",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Play Store",
+          href: "https://play.google.com/store/apps/details?id=org.kingsroute.app",
+          icon: <SmartphoneIcon className="size-3" />,
+        },
+        {
+          type: "Loveworld App Store",
+          href: "https://web.lwappstore.com/share/lW-APP-Y26-LW5995",
+          icon: <SmartphoneIcon className="size-3" />,
+        },
+      ],
+      image: "/kingsroute.webp",
       video: "",
     },
     {

@@ -9,8 +9,9 @@ type AboutProps = {
 
 function About({ title, icon }: AboutProps) {
   const { setSection, section } = useSectionStore();
+  // Professional experience starts with the Jan 2024 internships; building since 2021.
   const diffInMilliseconds =
-    new Date().getTime() - new Date(2021, 2, 1).getTime();
+    new Date().getTime() - new Date(2024, 0, 1).getTime();
   const diffInYears = Math.floor(
     diffInMilliseconds / (1000 * 60 * 60 * 24 * 365.25),
   );

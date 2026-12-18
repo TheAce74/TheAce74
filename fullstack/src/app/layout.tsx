@@ -46,10 +46,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     creator: "@TheAce74",
   },
-  verification: {
-    google: "",
-    yandex: "",
-  },
 };
 
 export default function RootLayout({
